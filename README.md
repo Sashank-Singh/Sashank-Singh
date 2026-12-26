@@ -3,10 +3,13 @@
 <p align="center">
   <a href="https://sashanksingh.com">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://sashanksingh.com/resume">Resume</a> &nbsp;·&nbsp;
-  <a href="https://blog.sashanksingh.com">Blog</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/sashanksingh08">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/sashanksingh_">Instagram</a> &nbsp;·&nbsp;
   <a href="mailto:singhsashank08@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <a href="https://x.com/shank2600"><img src="./x.svg" alt="X" height="36" /></a>&nbsp;
+  <a href="https://linkedin.com/in/sashanksingh08"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="36" /></a>&nbsp;
+  <a href="https://instagram.com/sashanksingh_"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="36" /></a>
 </p>
 
 I have 2+ years of experience building production backend, cloud and AI systems, from first design to production support.
