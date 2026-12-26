@@ -1,52 +1,46 @@
-<h1 align="center">Hello 👋, I'm Sashank</h1>
-
-<h3 align="center">Software Engineer with 2+ years of experience</h3>
-
-- 🔭 I’m currently working on <a href="https://alphasphere.trade">Alphasphere AI</a>
-
-- 🧪 Building <a href="https://agenttwin.si/">AgentTwin</a>, a Node.js workflow-testing tool for application and AI-agent failures.
-
-- 🌱 I’m currently learning <b>Data Structures & Algorithms</b>
-
-- 👨‍💻 My Portfolio is <a href="https://sashanksingh.com">https://sashanksingh.com</a>
-
-- 💬 Ask me about <b>React, Python, TypeScript, PyTorch, RL</b>
-
-- 📫 How to reach me <b>singhsashank08@gmail.com</b>
-
-- 📄 Know about my experiences <a href="https://sashanksingh.com/resume">https://sashanksingh.com/resume</a>
-
-<h3 align="left">Connect with me:</h3>
-
-<p align="left">
-  <a href="https://linkedin.com/in/sashanksingh08" target="_blank">
-    <img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="linkedin"
-      height="30"
-      width="40" />
-  </a>
-
-  <a href="https://instagram.com/sashanksingh_" target="_blank">
-    <img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-      alt="instagram"
-      height="30"
-      width="40" />
-  </a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,azure,bash,css,docker,express,git,graphql,html,js,jenkins,jest,kafka,kubernetes,linux,mongodb,mysql,nextjs,nodejs,opencv,postgres,postman,py,pytorch,react,redis,tailwind,tensorflow,ts" />
-</p>
-
-<br/>
+<a href="https://sashanksingh.com"><img src="./hero.svg" alt="Sashank Singh. Software Engineer, San Francisco. Founder of AgentTwin and Times of San Francisco." width="100%" /></a>
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=sashank-singh&theme=tokyonight"
-    alt="sashank-singh"
-  />
+  <a href="https://sashanksingh.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://sashanksingh.com/resume">Resume</a> &nbsp;·&nbsp;
+  <a href="https://blog.sashanksingh.com">Blog</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/sashanksingh08">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/sashanksingh_">Instagram</a> &nbsp;·&nbsp;
+  <a href="mailto:singhsashank08@gmail.com">Email</a>
+</p>
+
+I have 2+ years of experience building production backend, cloud and AI systems, from first design to production support.
+
+### What I'm building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://agenttwin.si/"><img src="./agenttwin.svg" alt="AgentTwin website" width="100%" /></a>
+      <br/><br/><b><a href="https://agenttwin.si/">AgentTwin</a></b><br/>A developer tool for testing AI agents on realistic copies of the services they use. 13,000+ npm downloads.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://timesofsf.com"><img src="./timesofsf.svg" alt="Times of San Francisco website" width="100%" /></a>
+      <br/><br/><b><a href="https://timesofsf.com">Times of San Francisco</a></b><br/>An AI news site covering the city, with cited stories from 32 sources. Grew to 1,000 users.
+    </td>
+  </tr>
+</table>
+
+### Experience
+
+| Company | Role | Highlight |
+| :-- | :-- | :-- |
+| **AlphaSphere** | Founding Software Engineer | Scaled a real-time trading backend to 10,000 connections and cut latency 30% |
+| **NutraCompass** | Software Engineer | Raised mobile crash-free sessions from 91% to 99.2% |
+| **Headstarter** | Software Engineering Resident | Fine-tuned a language model from 70% to 92% accuracy |
+| **Fellowship.ai** | Data Science & ML Fellow | Cut weekly research from 40 hours to under 4 with a web agent |
+
+### Languages and tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,express,fastapi,graphql,html,css,tailwind,pytorch,tensorflow,opencv,postgres,mysql,mongodb,redis,kafka,aws,azure,gcp,docker,kubernetes,terraform,jenkins,jest,postman,git,linux,bash&perline=16" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Express, FastAPI, GraphQL, HTML, CSS, Tailwind, PyTorch, TensorFlow, OpenCV, PostgreSQL, MySQL, MongoDB, Redis, Kafka, AWS, Azure, Google Cloud, Docker, Kubernetes, Terraform, Jenkins, Jest, Postman, Git, Linux, Bash" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sashank-singh&theme=tokyonight" alt="GitHub contributions and streak" />
 </p>
